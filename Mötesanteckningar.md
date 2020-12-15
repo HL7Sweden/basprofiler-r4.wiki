@@ -1,14 +1,16 @@
 # 2020-12-15
 
 Närvarande:
-Daniel Karlsson
-Torbjörn Dahlin
-Erik Tainio-Lagusson
-Emelie Gross
-Katrin Abdulal
-Tobias Blomberg
-Viktor Jernelöv
+* Daniel Karlsson
+* Torbjörn Dahlin
+* Erik Tainio-Lagusson
+* Emelie Gross
+* Katrin Abdulal
+* Tobias Blomberg
+* Viktor Jernelöv
 
 # Agenda
 1. Genomgång av ärenden på Github
+* #12 positivt eller negativt att mappning är hårt kopplad till profilen? Är det bättre att underhålla mappning separat, eller ska mappningar läggas till enbart om de antas vara stabila? Hur sker versionshantering av profiler? EG: bakåtkompatibla ändringar? EHM använder mappningar i profiler för att lägga till termbeskrivningar. Bra, om det finns något att mappa mot. Ska man mappa alla element eller bara några? VJ: mappning på attribut eller resursnivå? EG: ex. mappning från FHIR till tjänstekontrakt behöver ske på attributnivå. TD: ska man mappa bör de vara exekverbara, cf. VTIM-mappningar som var oanvändbara... Mappa på basprofilnivå eller en vidare profilering? EG: på basprofilnivå kanske NI/NIM, tjänstekontrakt kan kräva mappning på underprofiler. TD: olika mappningar relevanta på olika nivåer, ex. NI-mappning endast på viss nivå/vissa profiler, NIM-mappning oftare relevant. --> Identifera användningsfall, ex. stöd för förståelse av profilen, exekverbar mappning, "profil baserad på"/hänsynsmappning.
+* 
 2. Övriga frågor

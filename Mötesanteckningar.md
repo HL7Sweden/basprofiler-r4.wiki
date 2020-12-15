@@ -17,3 +17,4 @@ Närvarande:
 * #2 LMA vi behöver följa upp om LMA-nummer ska läggas till som ytterligare en slice på identifier.
 * #10 identifiera delar som är relevant för profilering, delar där man kan återanvända profilering gjord tidigare (ex.vis HumanName, Address). identifier: HSA-id, ... Relation till PractitionerRole. Samlat grepp på Practitioner (personen) och PractitionerRole (roll/uppdrag i organisation)? EG: börja med Practitioner. 
 2. Övriga frågor
+* Alla önskar varandra en God Jul och ett Gott Nytt År 

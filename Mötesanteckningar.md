@@ -13,6 +13,7 @@ Närvarande:
 * Lars Börjeson
 * Katrin Abdulal
 * Tobias Blomberg
+* Helen Broberg (från 15:00)
 
 # Agenda
 1. Genomgång av ärenden på Github
@@ -30,6 +31,7 @@ Kandidater för återanvändning från tidigare arbete är:<br/>
 
 Element som vi inte har berört tidigare som kan vara relevanta att profilera:<br/>
 -qualification<br/>
+**Förskrivarkod**, **legitimerade yrkestitlar** och **specialistkompetenser** bör kunna representeras. Yrkeskoder läggs förslagsvis på PractitionerRole när den resursen profileras. Kristofer får i uppgift att sammanställa källor (inklusive URI) för de värdemängder som Socialstyrelsen ansvarar för. 
 
 
 * #8 - Bedömning av lösningar för hantering av sekretessmarkering

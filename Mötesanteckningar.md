@@ -1,4 +1,47 @@
+# 2021-01-12
+
+
+Närvarande:
+* Arvid Thunholm
+* Viktor Jernelöv (till 15:30)
+* Kristofer Johansson
+* Fredrik Jonson
+* Daniel Karlsson (till 15:00)
+* Emmeli Gross (till 15:00)
+* Elisabeth Vajta Engström
+* Rebecka Hansson
+* Lars Börjeson
+* Katrin Abdulal
+* Tobias Blomberg
+
+# Agenda
+1. Genomgång av ärenden på Github
+* #12 - Mappings?
+Kan användas som ett sätt att dokumentera profilen på en "lös" nivå. Medför potentiellt problem då man knyter profilen hårt mot den produkt man mappar mot. Om den externa källan man mappar till är en entydig kravställare till innehåll skulle man kunna tänka sig att mappning görs i basprofilen. Något sånt finns inte för Patient. Ärendet stängs därmed.
+
+* #9 - Tilltalsnamn hanteras inte? Dubbelnamn ("Knut-Christer")?
+eHM samt Cambio använder den modell för representation av tilltalsnamn som finns beskriven i ärendet. NLLPatient är profilen på Simplifier som kan användas som mall för att ta fram lösningen för basprofilen. Görs av Arvid och Tobias.
+
+* #10 - Basprofil för Practitioner
+Kandidater för återanvändning från tidigare arbete är:
+-identifier
+-name
+-address
+
+Element vi inte har berört tidigare som kan vara relevanta att profilera:
+-qualification
+-
+
+* #8 - Bedömning av lösningar för hantering av sekretessmarkering
+Intet nytt har skett under ledigheten. Till nästa möte ska Daniel och Tobias kunna presentera förslag på hur lösningen kan implementeras i basprofilen.
+
+* #2 - Patient - enable the use of Swedish ID types in Patient.identifier
+En egen profil på Identifier har tagits fram av Arvid för att kunna erbjuda en profilerad datatyp för det behovet. Den inkluderas dock ej i basprofilen för Patient. Ärendet stängs därmed.
+
+2. Övriga frågor
+
 # 2020-12-15
+
 
 Närvarande:
 * Daniel Karlsson

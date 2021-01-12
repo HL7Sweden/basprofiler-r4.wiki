@@ -16,21 +16,21 @@ Närvarande:
 
 # Agenda
 1. Genomgång av ärenden på Github
-* #12 - Mappings?
+* #12 - Mappings?<br/>
 Kan användas som ett sätt att dokumentera profilen på en "lös" nivå. Medför potentiellt problem då man knyter profilen hårt mot den produkt man mappar mot. Om den externa källan man mappar till är en entydig kravställare till innehåll skulle man kunna tänka sig att mappning görs i basprofilen. Något sånt finns inte för Patient. Ärendet stängs därmed.
 
-* #9 - Tilltalsnamn hanteras inte? Dubbelnamn ("Knut-Christer")?
+* #9 - Tilltalsnamn hanteras inte? Dubbelnamn ("Knut-Christer")?<br/>
 eHM samt Cambio använder den modell för representation av tilltalsnamn som finns beskriven i ärendet. NLLPatient är profilen på Simplifier som kan användas som mall för att ta fram lösningen för basprofilen. Görs av Arvid och Tobias.
 
-* #10 - Basprofil för Practitioner
-Kandidater för återanvändning från tidigare arbete är:
--identifier
--name
--address
+* #10 - Basprofil för Practitioner<br/>
+Kandidater för återanvändning från tidigare arbete är:<br/>
+-identifier<br/>
+-name<br/>
+-address<br/>
 
-Element vi inte har berört tidigare som kan vara relevanta att profilera:
--qualification
--
+Element som vi inte har berört tidigare som kan vara relevanta att profilera:<br/>
+-qualification<br/>
+
 
 * #8 - Bedömning av lösningar för hantering av sekretessmarkering
 Intet nytt har skett under ledigheten. Till nästa möte ska Daniel och Tobias kunna presentera förslag på hur lösningen kan implementeras i basprofilen.

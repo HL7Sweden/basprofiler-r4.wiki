@@ -31,7 +31,8 @@ Kandidater för återanvändning från tidigare arbete är:<br/>
 
 Element som vi inte har berört tidigare som kan vara relevanta att profilera:<br/>
 -qualification<br/>
-**Förskrivarkod**, **legitimerade yrkestitlar** och **specialistkompetenser** bör kunna representeras. Yrkeskoder läggs förslagsvis på PractitionerRole när den resursen profileras. Kristofer får i uppgift att sammanställa källor (inklusive URI) för de värdemängder som Socialstyrelsen ansvarar för. 
+**Förskrivarkod**, **legitimerade yrkestitlar** och **specialistkompetenser** bör kunna representeras. Yrkeskoder läggs förslagsvis på PractitionerRole när den resursen profileras. Kristofer får i uppgift att sammanställa källor (inklusive URI) för de värdemängder som Socialstyrelsen ansvarar för. Emmeli uppdras att beskriva hur förskrivarkod kopplat till Practitioner i NLL.<br/>
+Tobias och Lars läser in sig på Practitioner och PractitionerRole och gör en sammanställning till nästa möte.
 
 
 * #8 - Bedömning av lösningar för hantering av sekretessmarkering

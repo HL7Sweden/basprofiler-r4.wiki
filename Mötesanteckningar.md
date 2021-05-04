@@ -1,3 +1,38 @@
+# 2021-05-04
+Närvarande:
+* Rikard Lövström
+* Anna Rossander
+* Päivi Piirainen
+* Daniel Karlsson
+* Arvid Thunholm (ordförande)
+* David Tegel
+* Mattias Colliander
+* Viktor Een
+* Tobias Blomberg
+* Viktor Jernelöv (sekreterare)
+* Mikael Wintell
+* Oskar Thunman
+
+# Agenda
+1. **Basprofil Practitioner + PractitionerRole** 
+
+PractitionerRole identifier (issue 20)
+Möjligheten att använda HSA-id för detta ändamål är tillagt som alternativ. Blir dock problematiskt då varje PractitionerRole enbart kan referera till 0..1 Practitioner. Lars som fått på sig att utreda frågan är inte med på detta möte.
+
+PractitionerRole code + qualification (issue 19 + 13)
+Förslag på hur HSA Befattningskoder ska läggas in i profilen skjuts på tills nästa gång då Lars inte deltar på detta möte.
+HOSP, SOSNYK och SKRs yrkeskoder är valbara slicear i Practitioner. SOSNYK och SKRs yrkeskoder läggs även med som slicear i PractitionerRole. 
+Ett nytt ärende för hur PractitionerRole.specialty ska användas läggs upp.
+
+2. **Ballotering av patientprofil**
+HL7 Sverige positiva till ballotering till HL7 Sveriges medlemmar via hemsidan. Frågan är också lyft till SKRs NSG strukturerad vårdinformation för 
+att möjliggöra ögon från regionerna. Även Swedish Medtech är en tänkbar mottagare av balloten. Information kring innehållet i balloten finns på HL7 Sveriges hemsida. Ett fönster på en månad från utskick kommer ges för synpunkter.
+
+3. **Rapport från Encounter-kodverk**
+VGR, eHM + Cambio har diskussioner om att statuselementet i resursen är lite tunt. Man arbetar på att ta fram ett förslag på den resursen till HL7 Sveriges styrelse. Information om att arbetet pågår kan publiceras på HL7 Sveriges hemsida. 
+
+
+
 # 2021-01-12
 
 

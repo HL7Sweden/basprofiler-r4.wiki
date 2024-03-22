@@ -31,8 +31,8 @@ Dessutom en teknisk/administrativ arbetsgrupp bestående av Niclas Hugosson, Bj�
 
 Jag har följande förslag på arbetsgrupper:
 
-* Organization – Daniel Karlsson sammankallande, Cambio, Carasent medverkar
-* Patient – Victor Jernelöv sammankallande, Inera, Carasent medverkar
+* [Organization](https://github.com/orgs/HL7Sweden/projects/3) – Daniel Karlsson sammankallande, Cambio, Carasent medverkar
+* [Patient](https://github.com/orgs/HL7Sweden/projects/4) – Victor Jernelöv sammankallande, Inera, Carasent medverkar
 * Uppmärksamhetsinformation (startar senare i vår, väntar på remissvar på openEHR-remiss) – Claudia Ehrentraut sammankallande, Inera, Cambio medverkar
 
 Ytterligare dessa som saknar sammankallande:

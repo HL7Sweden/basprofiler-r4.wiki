@@ -10,6 +10,7 @@
   * TA-gruppen
   * Andra rapporter?
 * Nya arbetsgrupper
+  * Medication
 * Ärenden utan arbetsgrupper - behov av "redaktionskommitté"
 * På gång
   * [Sparked](https://confluence.csiro.au/display/FHIR/SPARKED+-+AU+FHIR+Accelerator)

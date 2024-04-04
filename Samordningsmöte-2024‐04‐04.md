@@ -12,6 +12,6 @@
 * Nya arbetsgrupper
 * Ärenden utan arbetsgrupper - behov av "redaktionskommitté"
 * På gång
-  * Sparked
+  * [Sparked](https://confluence.csiro.au/display/FHIR/SPARKED+-+AU+FHIR+Accelerator)
   * [FHIR Fagforum](https://hl7norway.github.io/best-practice/docs/FHIR-faglig-forum/)
 * Övrigt

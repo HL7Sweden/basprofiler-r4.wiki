@@ -3,10 +3,12 @@
 ## Agenda
 
 * Välkomna
-* Pågående arbetsgrupper
+* Rapporter
   * [Patient](https://github.com/orgs/HL7Sweden/projects/4)
   * [Organization](https://github.com/orgs/HL7Sweden/projects/3)
   * [Uppmärksamhetsinformation](https://github.com/orgs/HL7Sweden/projects/4)
+  * TA-gruppen
+  * Andra rapporter?
 * Nya arbetsgrupper
 * Ärenden utan arbetsgrupper - behov av "redaktionskommitté"
 * På gång

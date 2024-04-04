@@ -9,5 +9,7 @@
   * [Uppmärksamhetsinformation](https://github.com/orgs/HL7Sweden/projects/4)
 * Nya arbetsgrupper
 * Ärenden utan arbetsgrupper - redaktionskommitté
-* Sparked
+* På gång
+  * Sparked
+  * [FHIR Fagforum](https://hl7norway.github.io/best-practice/docs/FHIR-faglig-forum/)
 * Övrigt

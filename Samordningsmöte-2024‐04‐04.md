@@ -49,7 +49,7 @@ En ny arbetsgrupp för Medication-resursen skapas och leds av Mattias Colliander
 
 ### R5
 
-Frågan om en version för FHIR R5 lyftes. Enligt flera källor är det vanligt att man avvaktar införande av R5 och väntar på R6 som förväntas komma tidigast 2026.
+Frågan om en version för FHIR R5 lyftes. Enligt flera källor är det vanligt att man avvaktar införande av R5 och väntar på R6 som förväntas komma tidigast 2026. Finns det organisationer som har behov av basprofiler för R5 får behovet lyftas som ett förslag till en arbetsgrupp.
 
 ## Redaktionskommitte
 

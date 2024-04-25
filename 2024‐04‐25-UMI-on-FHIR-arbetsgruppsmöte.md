@@ -2,8 +2,7 @@
 Rikard Lövström, David Wetterbro, Thomas Siltberg, Claudia Ehrentraut
 
 # Anteckningar
-Kort presentationsrunda
-Börjat diskutera hur vi ta oss an frågan 
+Efter kort presentationsrunda, börjat diskutera hur vi ta oss an frågan:
 * Thomas visar informationsmodell för tjänstekontraktet (TK) 
 * Claudia presenterar openEHR-templaten för UMI
 * Norge har gjort ett arbete med FHIR: [HL7 Norway no-basis | no-basis-AllergyIntolerance - SIMPLIFIER.NET](https://simplifier.net/hl7norwayno-basis/nobasisallergyintolerance) (finns i deras IG för basprofiler [HL7 Norway no-basis - SIMPLIFIER.NET](https://simplifier.net/hl7norwayno-basis/~resources?category=Profile)). Ska vår profil/profiler ingår inom en egen IG eller ska de ingå i IG:n för basprofiler

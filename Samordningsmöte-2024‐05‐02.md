@@ -6,5 +6,6 @@
   * Arbetsgrupper
 * Diskussion/sammanfattning
   * Process för arbetsgrupper, dokumentation
+  * Utbildning
 * Nästa möte
   * Inte 6 juni...

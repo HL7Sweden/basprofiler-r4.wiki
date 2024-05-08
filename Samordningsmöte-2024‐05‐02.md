@@ -30,9 +30,9 @@ UNdersökning av vad andra länder gjort, ffa. Norge.
 
 ### Organization
 
-Två uppsättningar ändringar:
+Två uppsättningar ändringar. Medlemmar i samordningsgruppen uppmanas se över ändringarna för att diskutera införlivande av ändringarna vid nästa möte.
 
-1. bindning av Organzation.type till HSAVerksamhetskod är troligtvis fel om man tittar på [exempel-bindningen i resursen](https://hl7.org/fhir/R4/valueset-organization-type.html). Föreslås att flytta kodverket för verksamhetstyp till en relaterad HealthcareService. Ändringen är genomförd i en branch: [GitHub](https://github.com/HL7Sweden/basprofiler-r4/tree/organization-type-binding) [ci-build](https://build.fhir.org/ig/HL7Sweden/basprofiler-r4/branches/organization-type-binding/artifacts.html). Medlemmar i samordningsgruppen uppmanas se över ändringarna för att diskutera införlivande av ändringarna vid nästa möte.
+1. bindning av Organzation.type till HSAVerksamhetskod är troligtvis fel om man tittar på [exempel-bindningen i resursen](https://hl7.org/fhir/R4/valueset-organization-type.html). Föreslås att flytta kodverket för verksamhetstyp till en relaterad HealthcareService. Ändringen är genomförd i en branch: [GitHub](https://github.com/HL7Sweden/basprofiler-r4/tree/organization-type-binding) [ci-build](https://build.fhir.org/ig/HL7Sweden/basprofiler-r4/branches/organization-type-binding/artifacts.html). 
 
 2. ytterligare element som används i Sverige idag men som saknas i FHIR Organization. Förslaget innehåller 5 extensions:
 * en för att beskriva att en organisation är aktiv. Nuvarande element Organization.active har beskrivningen "Whether the organization's record is still in active use". Ett ärende har skapats på [HL7s Jira](https://jira.hl7.org/browse/FHIR-45366).

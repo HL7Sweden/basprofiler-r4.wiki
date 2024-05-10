@@ -65,14 +65,23 @@ VARFÖR - Vilka användningsfall som primärt står som mottagare av leveransen 
 
 NÄR - Eftersom vi har deltagande på frivillig bas är tidsfaktorn viktig på ärendenivå. Vi bör nyttja faktiska behov som kan driva arbetet och sträva efter agil leverans, dvs någorlunda täta iterationer. Där är tidsfaktorn en viktig parameter vid prioritering av ärenden.
 
+## Nya arbetsgrupper
+
+### Översättning
+
+Enligt diskussion nedan inrättas en arbetsgrupp för översättning. VGR, EHM, Inera, HL7 Sverige räcker upp handen. Daniel Karlsson är tentativt sammankallande.
+
 ## Övriga frågor
 
 ### Översättning
 
 Det finns behov av översättning av bl.a. HL7-kodverk till svenska. Inera har gjort arbete tidigare som skulle kunna vara en utgångspunkt. EHM har översatt vissa kodverk för användning i NLL.
 
-## Nya arbetsgrupper
+### Utbildning
 
-### Översättning
+En introduktion till det praktiska arbetet och de verktyg som används i basprofilarbetet ska hållas. Innehåll föreslås var:
+* verktygen (FHIR IG Publisher, FHIR Shorthand)
+* byggprocessen (hur man skapar en implementationsguide)
+* demonstration av det pratktiska arbetet
 
-Enligt diskussion ovan inrättas en arbetsgrupp för översättning. VGR, EHM, Inera, HL7 Sverige räcker upp handen. Daniel Karlsson är tentativt sammankallande.
+

@@ -11,3 +11,5 @@ Rikard Lövström, Thomas Siltberg, Ann-Sofie Avindell, Daniel Karlsson, Matthia
 * Daniel Kollar med Rob Hausam och Giorgio Cangioli vad som är status i arbetet med ISO 
 * Rikard skapar en powerpoint kring användningsfall
 * Matthias kollar kring möjlighet att få tillgång till en Confluence-yta
+* Thomas tar fram en första mappning till Flag-resursen, tar hjälp av Claudia vid behov
+* Claudia bokar nytt möte 

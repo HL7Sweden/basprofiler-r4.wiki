@@ -11,7 +11,7 @@
 
 
 # Anteckningar
-* Kollat på Thomas IG-utkast [och mappning till resurser för de olika grupper av uppmärksamhetsinformation](http://alertinformation.fhir.siltbergconsulting.se/)
+* Kollat på Thomas IG-utkast [IG UMI](http://alertinformation.fhir.siltbergconsulting.se/)
 * Kollat på Claudias mappning till Flag samt Thomas påbörjat mappning till resurser för de olika UMI-grupper (som kan användas under supporting info) Diskuterat att beskrivning beslut för särskild vårdrutin inte kan hanteras direkt under FLag. Frågan om varför den beskrivningen behövs. Behövs för att det som skickas under kod inte ger hela bilden. Diskuterat att Snomed-koder under beslut för särskild vårdrutin inte speglar hela innebörden av motsvarande innehåll i kolumn A. Frågan är hur detta ska hanteras vid informationsöverföring. 
 * Kollat på Rikards powerpoint kring användningsfall: 
 Usecase 1: ange UMI i ett system, visa upp detta UMI i ett annat system.

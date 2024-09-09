@@ -9,7 +9,7 @@ Tanken med mötet den 9 september är att representanter från Norge ansluter ig
 
 # Anteckningar
 Kjetil och Bent berättar hur framför allt släcka fungerar för kritisk information
-* **Slet **- används för felregistreringar eller dubbelregistreringar
+* **Slet** - används för felregistreringar eller dubbelregistreringar
 * **Avkreft** - (främst för överkänslighet, kan sätta slutdatum när (misstänkt) smitta är avkreftet (kommer bli ändring kring smittregistrering i Norge), för behandling kan slutdatum sättas
 
 Gått genom profilerna och hur slet/avkreft realiseras i dem, t.ex. https://utviklerportal.nhn.no/informasjonstjenester/kritisk-informasjon/kritisk-info-fhir-api/hit-critical-information/docs/fhir-resources/kjallergyintolerancemd/

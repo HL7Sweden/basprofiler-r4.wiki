@@ -11,3 +11,4 @@
 * [2024-06-17](https://github.com/HL7Sweden/basprofiler-r4/wiki/2024%E2%80%9006%E2%80%9017-UMI-on-FHIR-arbetsm%C3%B6te)
 * [2024-08-26](https://github.com/HL7Sweden/basprofiler-r4/wiki/2024%E2%80%9008%E2%80%9026-UMI-on-FHIR-arbetsm%C3%B6te)
 * [2024-09-09](https://github.com/HL7Sweden/basprofiler-r4/wiki/2024%E2%80%9009%E2%80%9009-UMI-on-FHIR-arbetsm%C3%B6te)
+* [2024-09-23](https://github.com/HL7Sweden/basprofiler-r4/wiki/2024%E2%80%9009%E2%80%9023-UMI-on-FHIR-arbetsm%C3%B6te)

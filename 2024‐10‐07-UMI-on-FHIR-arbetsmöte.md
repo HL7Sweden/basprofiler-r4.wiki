@@ -7,6 +7,7 @@ Anteckningar
 * Kollat på utkast av Thomas IG: http://alertinformation.fhir.siltbergconsulting.se/
 * Diskuterat att vi kanske vill hålla IG:n mer öppet, t.ex. hantera ICD-10 och Snomed CT istället för enbart Snomed CT
 * Diskussion om man kan använda en FHIR-resurs utan att profilera
+* Diskutera scopet för arbetet igen, om det ska vara överföring till NPÖ eller mer generell informationsförsörjning till en patientöversikt.
 
 
 Att göra
